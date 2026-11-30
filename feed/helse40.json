@@ -4,48 +4,48 @@
     "no": "Helse 4.0 — siste signaler",
     "en": "Health 4.0 — latest signals"
   },
-  "updated": "2026-11-23T06:40:03Z",
+  "updated": "2026-11-30T06:39:18Z",
   "items": [
     {
       "title": {
-        "no": "NHN dokumenterer MyHealth@EU-pasientoppsummering i test og QA",
-        "en": "NHN documents a MyHealth@EU patient summary in test and QA"
+        "no": "NHN publiserer MyHealthEU-pasientoppsummering via FHIR R4",
+        "en": "NHN publishes a MyHealthEU patient summary through FHIR R4"
       },
       "summary": {
-        "no": "NHNs utviklerportal publiserte 16. november dokumentasjon for en MyHealth@EU-pasientoppsummering via Patient/$everything i FHIR R4 4.0.1; løsningen er bare tilgjengelig i test og QA. Versjonen omfatter allergier og kritiske medisinske tilstander, mens legemidler, prosedyrer og medisinsk utstyr ikke leveres i disse seksjonene. Konsekvens for Helse 4.0: bruk dette som en avgrenset integrasjons- og profilvalidering, ikke som produksjonsklart eller komplett forløpsgrunnlag.",
-        "en": "NHN's developer portal published documentation on 16 November for a MyHealth@EU patient summary through Patient/$everything in FHIR R4 4.0.1; it is available only in test and QA. This version covers allergies and critical medical conditions, while medications, procedures and medical devices are not supplied in those sections. Health 4.0 consequence: use it for bounded integration and profile validation, not as a production-ready or complete care-pathway data source."
+        "no": "NHN publiserte 26. november dokumentasjon for å hente en MyHealthEU-pasientoppsummering via Patient/$everything med representation=myhealtheu. Løsningen er kun tilgjengelig i test og QA, bygger på FHIR R4 4.0.1 med versjonerte EHDS-profiler, og omfatter foreløpig allergier og kritiske medisinske tilstander; legemidler, prosedyrer og medisinsk utstyr er ikke levert i disse seksjonene. Konsekvens for Helse 4.0: bruk dette som en avgrenset EHDS/FHIR-integrasjonstest, pin profil- og kodeverksversjoner, og ikke behandle responsen som produksjonsklar eller som et komplett forløpsgrunnlag.",
+        "en": "On 26 November, NHN published documentation for retrieving a MyHealthEU patient summary through Patient/$everything with representation=myhealtheu. It is available only in test and QA, uses FHIR R4 4.0.1 with versioned EHDS profiles, and currently covers allergies and critical medical conditions; medications, procedures and medical devices are not supplied in those sections. Health 4.0 consequence: use this as a bounded EHDS/FHIR integration test, pin profile and terminology versions, and do not treat the response as production-ready or as a complete care-pathway source."
       },
       "source": "Norsk helsenett — Utviklerportal",
-      "url": "https://utviklerportal.nhn.no/informasjonstjenester/kjernejournal/kritisk-informasjon/kritisk-info-fhir-api/hit-critical-information/docs/fhir-resources/patient-everything-myhealthmd",
-      "date": "2026-11-16",
+      "url": "https://utviklerportal.nhn.no/informasjonstjenester/kjernejournal/kritisk-informasjon/kritisk-info-fhir-api/hit-critical-information/docs/fhir-resources/patient-everything-myhealtheumd",
+      "date": "2026-11-26",
       "impact": "medium"
     },
     {
       "title": {
-        "no": "MyHealth-profilen for kritisk medisinsk tilstand er spesifisert",
-        "en": "The MyHealth profile for critical medical conditions is specified"
+        "no": "MyHealthEU-pasientoppsummering får et Kafka-topic i test og QA",
+        "en": "MyHealthEU patient summaries gain a Kafka topic in test and QA"
       },
       "summary": {
-        "no": "NHN publiserte 18. november detaljert dokumentasjon for MyHealth Condition-profilen, basert på FHIR R4 og MyHealth EPS 1.0.0-poc. Profilen krever koding som følger eHDSIProblemWithExceptions; Kjernejournal-koder og ICD-10-behandling beskrives, og fritekst beholdes uten automatisk oversettelse. Konsekvens for Helse 4.0: versjoner kodeverk og valideringsregler eksplisitt, og ikke anta at nasjonale kritisk-informasjon-koder kan mappes direkte til SNOMED CT.",
-        "en": "On 18 November, NHN published detailed documentation for the MyHealth Condition profile, based on FHIR R4 and MyHealth EPS 1.0.0-poc. The profile requires coding compatible with eHDSIProblemWithExceptions; Kjernejournal codes and ICD-10 handling are described, and free text is retained without automatic translation. Health 4.0 consequence: version terminology and validation rules explicitly, and do not assume national critical-information codes map directly to SNOMED CT."
+        "no": "NHN publiserte 27. november dokumentasjon for et internt Kafka-topic som publiserer komplette MyHealthEU FHIR R4-dokumenter når kritisk informasjon opprettes, endres eller slettes. Topicet er foreløpig kun tilgjengelig i NHNs test- og QA-miljøer, inneholder siste øyeblikksbilde per fødselsnummer fremfor historikk, og krever payload-kryptering, sikker nøkkelforvaltning og revisjonslogging hos konsumenten. Konsekvens for Helse 4.0: modeller strømmen som siste-gjeldende snapshot, håndter tomme Bundles ved sperring/personvernbegrensninger, og etabler tilgangs-, nøkkel- og auditkontroller før eventuell skalering.",
+        "en": "On 27 November, NHN published documentation for an internal Kafka topic that publishes complete MyHealthEU FHIR R4 documents when critical information is created, changed or deleted. The topic is currently available only in NHN test and QA, contains the latest snapshot per national identity number rather than history, and requires consumer-side payload encryption, secure key management and audit logging. Health 4.0 consequence: model the stream as a latest-state snapshot, handle empty Bundles caused by privacy restrictions, and establish access, key and audit controls before any scaling."
       },
       "source": "Norsk helsenett — Utviklerportal",
-      "url": "https://utviklerportal.nhn.no/informasjonstjenester/kjernejournal/kritisk-informasjon/kritisk-info-fhir-api/hit-critical-information/docs/fhir-resources/myhealth/myhealthconditioncriticalmedicalconditionmd",
-      "date": "2026-11-18",
-      "impact": "medium"
+      "url": "https://utviklerportal.nhn.no/informasjonstjenester/kjernejournal/kritisk-informasjon/kritisk-info-fhir-api/hit-critical-information/docs/fhir-resources/myhealth/myhealtheupatientsummarykafkatopicmd",
+      "date": "2026-11-27",
+      "impact": "high"
     },
     {
       "title": {
-        "no": "NHN legger til en skrivebeskyttet FHIR R4-visning av legemiddelgrunndata",
-        "en": "NHN adds a read-only FHIR R4 view of medicinal product data"
+        "no": "NHN anbefaler REST for nye integrasjoner mot Legemiddelgrunndata",
+        "en": "NHN recommends REST for new Legemiddelgrunndata integrations"
       },
       "summary": {
-        "no": "NHNs utviklerportal publiserte 20. november en skrivebeskyttet FHIR R4-visning av data fra Legemiddelgrunndata på /fhir/r4, ved siden av REST-API-et. Dette er en minimal førsteversjon, ikke full kompatibilitet med NoMA- eller H-resept-profiler; NHN anbefaler fortsatt REST-API-et for videre utvikling. Konsekvens for Helse 4.0: bruk en isolert FHIR-adapter for lesetilgang og behold eksplisitt profiltilpasning og REST som referanse for videre funksjoner.",
-        "en": "NHN's developer portal published a read-only FHIR R4 view of Legemiddelgrunndata on 20 November at /fhir/r4, alongside the REST API. This is a minimal first version, not full compatibility with NoMA or H-resept profiles; NHN still recommends the REST API for future development. Health 4.0 consequence: use an isolated FHIR adapter for read access and retain explicit profile mapping and the REST API as the reference for future functions."
+        "no": "NHNs utviklerportal publiserte 26. november en sammenligning av Legemiddelgrunndata sine REST- og FHIR-grensesnitt. REST er primær-API-et der videreutvikling skjer, mens FHIR R4 er skrivebeskyttet og vedlikeholdes for å lette migrering av eksisterende FHIR-konsumenter; tjenesten planlegger ikke større videreutvikling av FHIR-API-et. Innhold, endringssporing og enkelte ressurskoblinger skiller seg også mellom grensesnittene. Konsekvens for Helse 4.0: bruk REST som utgangspunkt for nye legemiddeldata-integrasjoner, og avgrens eventuell FHIR-tilpasning bak en versjonert adapter med eksplisitt håndtering av dataparitet.",
+        "en": "NHN's developer portal published a comparison of the Legemiddelgrunndata REST and FHIR interfaces on 26 November. REST is the primary API where future development will take place, while FHIR R4 is read-only and maintained to ease migration for existing FHIR consumers; no major further development of the FHIR API is planned. Content, change tracking and some resource relationships also differ between the interfaces. Health 4.0 consequence: use REST as the starting point for new medication-data integrations, and isolate any FHIR adaptation behind a versioned adapter with explicit data-parity handling."
       },
       "source": "Norsk helsenett — Utviklerportal",
-      "url": "https://utviklerportal.nhn.no/informasjonstjenester/legemiddelgrunndata/nompd/docs/developer/fhir/fhir-r4md",
-      "date": "2026-11-20",
+      "url": "https://utviklerportal.nhn.no/informasjonstjenester/legemiddelgrunndata/nompd/docs/developer/concepts/rest-vs-fhirmd",
+      "date": "2026-11-26",
       "impact": "medium"
     }
   ]
