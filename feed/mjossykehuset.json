@@ -4,47 +4,47 @@
     "no": "Mjøssykehuset — utviklingsaktiviteter",
     "en": "Mjøssykehuset — development activity"
   },
-  "updated": "2026-11-30T06:39:18Z",
+  "updated": "2026-12-14T06:49:12Z",
   "items": [
     {
       "title": {
-        "no": "Oppdatert gjennomføringsramme peker mot forberedelser i 2027 og bygging fra 2028",
-        "en": "Updated delivery framework points to preparations in 2027 and construction from 2028"
+        "no": "Revidert reguleringsforslag går til begrenset tilleggshøring",
+        "en": "Revised zoning proposal enters a limited supplementary hearing"
       },
       "summary": {
-        "no": "Helse Sør-Østs prosjektside, sist oppdatert 25. november, beskriver gjennomføring fram mot 2032–2033, mulig oppstart av forberedende arbeider i 2027 og gjennomføring fra 2028. Kontraktstrategien deler prosjektet i ni delprosjekter; de mest komplekse er planlagt som totalentrepriser med samspill, mens mindre komplekse deler skal bruke ordinære totalentrepriser. Konsekvens for prosjektet: bruk 2027/2028 som styrende planforutsetninger, men koble anskaffelses- og oppstartsbaselinen til formell reguleringsavklaring og modning av hvert delprosjekt.",
-        "en": "Helse Sør-Øst's project page, last updated on 25 November, describes delivery toward 2032–2033, possible preparatory works in 2027 and implementation from 2028. The contract strategy divides the project into nine subprojects; the most complex are planned as collaborative design-build contracts, while less complex parts use ordinary design-build contracts. Project consequence: use 2027/2028 as planning assumptions, but tie procurement and mobilisation baselines to formal zoning clearance and the maturity of each subproject."
-      },
-      "source": "Helse Sør-Øst RHF — gjennomføringsstrategi",
-      "url": "https://www.helse-sorost.no/utviklingsplaner-og-store-utviklings-og-byggeprosjekter/mjossykehuset/gjennomforingsstrategi-sykehuset-innlandet/",
-      "date": "2026-11-25",
-      "impact": "high"
-    },
-    {
-      "title": {
-        "no": "Reguleringsplanen står fortsatt til behandling i Ringsaker",
-        "en": "The zoning plan remains under consideration in Ringsaker"
-      },
-      "summary": {
-        "no": "Helse Sør-Østs reguleringsside, sist oppdatert 25. november, opplyser at planforslaget ble oversendt i april 2026, lagt ut til offentlig ettersyn i mai og behandles videre i Ringsaker kommune. Siden melder ikke om endelig vedtak; dette er en oppdatert statuskontroll, ikke et nytt kommunalt vedtak. Konsekvens for prosjektet: behold reguleringsgodkjenning og tilhørende adkomstinfrastruktur som kritiske porter for entreprisekonkurranser, tomteklargjøring og sikker fastsettelse av oppstartsdato.",
-        "en": "Helse Sør-Øst's zoning page, last updated on 25 November, says the plan proposal was submitted in April 2026, opened for public review in May and is still being processed by Ringsaker Municipality. The page reports no final approval; this is a current status check, not a new municipal decision. Project consequence: keep zoning approval and associated access infrastructure as critical gates for construction tenders, site preparation and firm mobilisation dates."
+        "no": "Helse Sør-Østs reguleringsside ble sist oppdatert 9. desember og opplyser at det reviderte planforslaget er lagt ut på begrenset høring 11. desember 2026–11. januar 2027; videre kommunal behandling legges opp til i første kvartal 2027. Dette er en ny høringsrunde, ikke et endelig reguleringsvedtak. Konsekvens for prosjektet: oppdater kritisk linje for reguleringsavklaring og la tomteklargjøring, adkomst og entreprisestart være betinget av høringsutfall og kommunal behandling.",
+        "en": "Helse Sør-Øst's zoning page was last updated on 9 December and says the revised proposal entered a limited hearing from 11 December 2026 to 11 January 2027, with further municipal consideration planned for Q1 2027. This is a new hearing round, not a final zoning approval. Project consequence: update the critical path for zoning clearance and keep site preparation, access and contractor mobilisation conditional on the hearing outcome and municipal processing."
       },
       "source": "Helse Sør-Øst RHF — regulering",
       "url": "https://www.helse-sorost.no/utviklingsplaner-og-store-utviklings-og-byggeprosjekter/mjossykehuset/regulering/",
-      "date": "2026-11-25",
+      "date": "2026-12-09",
       "impact": "high"
     },
     {
       "title": {
-        "no": "Foreløpig programgrunnlag konkretiserer kapasitet og behandlingsfunksjoner",
-        "en": "Preliminary programme baseline specifies capacity and treatment functions"
+        "no": "Foreløpig styreprotokoll viser tidlige anskaffelses- og beslutningsporter",
+        "en": "Preliminary board minutes set out early procurement and decision gates"
       },
       "summary": {
-        "no": "Helse Sør-Østs faktaside, sist oppdatert 25. november, oppgir et foreløpig program med 378 somatiske døgnplasser, 190 døgnplasser innen psykisk helsevern og TSB, 20 operasjonsstuer og to stråleterapirom, samt 134 461 m² bruttoareal. Opplysningene er uttrykkelig foreløpige mens prosjektet er i forprosjekt. Konsekvens for prosjektet: bruk kapasitetstallene som kontrollert grunnlag for romprogram, tekniske grensesnitt og entreprisedeling, men krev sporbar versjonering før de låses i kontraktsunderlag.",
-        "en": "Helse Sør-Øst's factsheet, last updated on 25 November, gives a preliminary programme of 378 somatic inpatient beds, 190 inpatient beds for mental health and substance-use services, 20 operating theatres and two radiotherapy rooms, with 134,461 m² gross area. The figures are explicitly preliminary while the project remains in pre-project. Project consequence: use the capacity figures as a checked basis for room programming, technical interfaces and contract packaging, but require traceable versioning before they are frozen in tender documentation."
+        "no": "Protokollen fra styremøtet 26. november beskriver pågående anskaffelse av arkitekt- og rådgivende ingeniørtjenester til styrende designgrunnlag, forberedelser til utlysning av rundkjøring og adkomstvei, og planlagt pasient- og arbeidsflytmedvirkning første halvår 2027. Den oppgir også at beslutning B4 for investeringsprosjektet foreløpig er planlagt medio 2028; dette er status fra november, ikke en ny beslutning i skanneuken. Konsekvens for prosjektet: bruk rådgiver- og adkomstpakkene som tidlige avhengigheter, og behandle B4 medio 2028 som en foreløpig beslutningsport i integrert plan.",
+        "en": "The 26 November board minutes describe ongoing procurement of architectural and engineering advisers for the governing design basis, preparations to tender the roundabout and access road, and patient/workflow participation planned for the first half of 2027. They also say investment-project decision B4 is provisionally planned for mid-2028; this is November status, not a new decision in the scan week. Project consequence: treat the adviser and access packages as early dependencies and mid-2028 B4 as a provisional decision gate in the integrated schedule."
       },
-      "source": "Helse Sør-Øst RHF — fakta om Mjøssykehuset",
-      "url": "https://www.helse-sorost.no/utviklingsplaner-og-store-utviklings-og-byggeprosjekter/mjossykehuset/fakta-sykehuset-innlandet/",
+      "source": "Sykehuset Innlandet HF — foreløpig styreprotokoll",
+      "url": "https://www.sykehuset-innlandet.no/4ae091/siteassets/om-oss/styret/protokoller/2026-11-26-protokoll-forelopig.pdf",
+      "date": "2026-11-26",
+      "impact": "medium"
+    },
+    {
+      "title": {
+        "no": "Gjennomføringsrammen står mot forberedelser i 2027 og bygging fra 2028",
+        "en": "Delivery framework still targets preparations in 2027 and construction from 2028"
+      },
+      "summary": {
+        "no": "Helse Sør-Østs gjennomføringsstrategi, sist oppdatert 25. november, legger fortsatt opp til mulige forberedende arbeider i 2027, gjennomføring fra 2028 og åpning i 2032–2033. Prosjektet er delt i ni delprosjekter, med samspill i de mest komplekse totalentreprisene. Konsekvens for prosjektet: bruk 2027/2028 som foreløpige planforutsetninger, men rebaser den kritiske linjen mot den nye høringen og investeringsbeslutningen før datoer låses i kontraktsplaner.",
+        "en": "Helse Sør-Øst's delivery strategy, last updated on 25 November, still targets possible preparatory works in 2027, implementation from 2028 and opening in 2032–2033. The project is divided into nine subprojects, with collaborative delivery for the most complex design-build packages. Project consequence: use 2027/2028 as provisional planning assumptions, but rebaseline the critical path against the new hearing and investment decision before fixing dates in contract plans."
+      },
+      "source": "Helse Sør-Øst RHF — gjennomføringsstrategi",
+      "url": "https://www.helse-sorost.no/utviklingsplaner-og-store-utviklings-og-byggeprosjekter/mjossykehuset/gjennomforingsstrategi-sykehuset-innlandet/",
       "date": "2026-11-25",
       "impact": "medium"
     }

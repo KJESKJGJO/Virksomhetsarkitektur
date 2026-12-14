@@ -4,48 +4,48 @@
     "no": "Helse 4.0 — siste signaler",
     "en": "Health 4.0 — latest signals"
   },
-  "updated": "2026-11-30T06:39:18Z",
+  "updated": "2026-12-14T06:49:12Z",
   "items": [
     {
       "title": {
-        "no": "NHN publiserer MyHealthEU-pasientoppsummering via FHIR R4",
-        "en": "NHN publishes a MyHealthEU patient summary through FHIR R4"
+        "no": "NHN dokumenterer kryptert MyHealthEU-strøm med FHIR R4",
+        "en": "NHN documents an encrypted MyHealthEU stream using FHIR R4"
       },
       "summary": {
-        "no": "NHN publiserte 26. november dokumentasjon for å hente en MyHealthEU-pasientoppsummering via Patient/$everything med representation=myhealtheu. Løsningen er kun tilgjengelig i test og QA, bygger på FHIR R4 4.0.1 med versjonerte EHDS-profiler, og omfatter foreløpig allergier og kritiske medisinske tilstander; legemidler, prosedyrer og medisinsk utstyr er ikke levert i disse seksjonene. Konsekvens for Helse 4.0: bruk dette som en avgrenset EHDS/FHIR-integrasjonstest, pin profil- og kodeverksversjoner, og ikke behandle responsen som produksjonsklar eller som et komplett forløpsgrunnlag.",
-        "en": "On 26 November, NHN published documentation for retrieving a MyHealthEU patient summary through Patient/$everything with representation=myhealtheu. It is available only in test and QA, uses FHIR R4 4.0.1 with versioned EHDS profiles, and currently covers allergies and critical medical conditions; medications, procedures and medical devices are not supplied in those sections. Health 4.0 consequence: use this as a bounded EHDS/FHIR integration test, pin profile and terminology versions, and do not treat the response as production-ready or as a complete care-pathway source."
-      },
-      "source": "Norsk helsenett — Utviklerportal",
-      "url": "https://utviklerportal.nhn.no/informasjonstjenester/kjernejournal/kritisk-informasjon/kritisk-info-fhir-api/hit-critical-information/docs/fhir-resources/patient-everything-myhealtheumd",
-      "date": "2026-11-26",
-      "impact": "medium"
-    },
-    {
-      "title": {
-        "no": "MyHealthEU-pasientoppsummering får et Kafka-topic i test og QA",
-        "en": "MyHealthEU patient summaries gain a Kafka topic in test and QA"
-      },
-      "summary": {
-        "no": "NHN publiserte 27. november dokumentasjon for et internt Kafka-topic som publiserer komplette MyHealthEU FHIR R4-dokumenter når kritisk informasjon opprettes, endres eller slettes. Topicet er foreløpig kun tilgjengelig i NHNs test- og QA-miljøer, inneholder siste øyeblikksbilde per fødselsnummer fremfor historikk, og krever payload-kryptering, sikker nøkkelforvaltning og revisjonslogging hos konsumenten. Konsekvens for Helse 4.0: modeller strømmen som siste-gjeldende snapshot, håndter tomme Bundles ved sperring/personvernbegrensninger, og etabler tilgangs-, nøkkel- og auditkontroller før eventuell skalering.",
-        "en": "On 27 November, NHN published documentation for an internal Kafka topic that publishes complete MyHealthEU FHIR R4 documents when critical information is created, changed or deleted. The topic is currently available only in NHN test and QA, contains the latest snapshot per national identity number rather than history, and requires consumer-side payload encryption, secure key management and audit logging. Health 4.0 consequence: model the stream as a latest-state snapshot, handle empty Bundles caused by privacy restrictions, and establish access, key and audit controls before any scaling."
+        "no": "NHN publiserte 10. desember dokumentasjon for et Kafka-topic som publiserer siste MyHealthEU-oppsummering som FHIR R4 Bundle; topicet er foreløpig bare tilgjengelig i test og QA, og er en komprimert nåtilstandsstrøm, ikke en historikk. I QA og produksjon krypteres payloaden, men Kafka-nøkkelen inneholder pasientens fødselsnummer i klartekst; konsumenten må også håndtere nøkkelforvaltning, revisjonslogging og tomme Bundles som erstatter tidligere tilstand. Konsekvens for Helse 4.0: modeller dette som siste-gjeldende snapshot, ikke som en uforanderlig hendelseslogg; behandle også nøkkelen som sensitiv, og bygg inn nøkkelrotasjon, tilgangsvern, identitets- og personvernregler, audit og eksplisitt håndtering av tom Bundle før eventuell skalering.",
+        "en": "On 10 December, NHN published documentation for a Kafka topic that publishes the latest MyHealthEU summary as a FHIR R4 Bundle; it is currently available only in test and QA and is a compacted current-state stream, not a history. QA and production payloads are encrypted, but the Kafka key contains the patient's national identity number in cleartext; consumers must also handle key management, audit logging and empty Bundles that replace prior state. Health 4.0 consequence: model this as a latest-state snapshot rather than an immutable event log, treat the key itself as sensitive, and build in key rotation, access controls, identity and privacy rules, audit and explicit empty-Bundle handling before scaling."
       },
       "source": "Norsk helsenett — Utviklerportal",
       "url": "https://utviklerportal.nhn.no/informasjonstjenester/kjernejournal/kritisk-informasjon/kritisk-info-fhir-api/hit-critical-information/docs/fhir-resources/myhealth/myhealtheupatientsummarykafkatopicmd",
-      "date": "2026-11-27",
+      "date": "2026-12-10",
       "impact": "high"
     },
     {
       "title": {
-        "no": "NHN anbefaler REST for nye integrasjoner mot Legemiddelgrunndata",
-        "en": "NHN recommends REST for new Legemiddelgrunndata integrations"
+        "no": "NHN anbefaler REST fremfor FHIR for nye legemiddeldata-integrasjoner",
+        "en": "NHN recommends REST over FHIR for new medication-data integrations"
       },
       "summary": {
-        "no": "NHNs utviklerportal publiserte 26. november en sammenligning av Legemiddelgrunndata sine REST- og FHIR-grensesnitt. REST er primær-API-et der videreutvikling skjer, mens FHIR R4 er skrivebeskyttet og vedlikeholdes for å lette migrering av eksisterende FHIR-konsumenter; tjenesten planlegger ikke større videreutvikling av FHIR-API-et. Innhold, endringssporing og enkelte ressurskoblinger skiller seg også mellom grensesnittene. Konsekvens for Helse 4.0: bruk REST som utgangspunkt for nye legemiddeldata-integrasjoner, og avgrens eventuell FHIR-tilpasning bak en versjonert adapter med eksplisitt håndtering av dataparitet.",
-        "en": "NHN's developer portal published a comparison of the Legemiddelgrunndata REST and FHIR interfaces on 26 November. REST is the primary API where future development will take place, while FHIR R4 is read-only and maintained to ease migration for existing FHIR consumers; no major further development of the FHIR API is planned. Content, change tracking and some resource relationships also differ between the interfaces. Health 4.0 consequence: use REST as the starting point for new medication-data integrations, and isolate any FHIR adaptation behind a versioned adapter with explicit data-parity handling."
+        "no": "NHNs dokumentasjon, publisert 10. desember, sier at REST er primær-API-et for Legemiddelgrunndata og anbefalt for nye integrasjoner; FHIR R4-grensesnittet er skrivebeskyttet og vedlikeholdes for eksisterende konsumenter, uten planlagt større videreutvikling. Grensesnittene skiller seg i datamodell og endringssporing, blant annet støtter REST versjonsbaserte differanser. Konsekvens for Helse 4.0: bruk en versjonert REST-adapter for nye koblinger til legemiddeldata, og ikke anta at FHIR er det kanoniske grensesnittet hos alle nasjonale kilder.",
+        "en": "NHN's documentation, published on 10 December, says REST is the primary Legemiddelgrunndata API and is recommended for new integrations; the FHIR R4 interface is read-only and maintained for existing consumers, with no major further development planned. The interfaces differ in data model and change tracking, including version-based diffs in REST. Health 4.0 consequence: use a versioned REST adapter for new medication-data connections and do not assume FHIR is the canonical interface for every national source."
       },
       "source": "Norsk helsenett — Utviklerportal",
       "url": "https://utviklerportal.nhn.no/informasjonstjenester/legemiddelgrunndata/nompd/docs/developer/concepts/rest-vs-fhirmd",
-      "date": "2026-11-26",
+      "date": "2026-12-10",
+      "impact": "medium"
+    },
+    {
+      "title": {
+        "no": "EHDS-høring åpner for kvalitetsmerking av helsedatasett",
+        "en": "EHDS consultation opens on health-data quality labels"
+      },
+      "summary": {
+        "no": "Helsedirektoratets EHDS-oversikt viser at EU-kommisjonens høring om Data Quality and Utility Label (artikkel 78) åpnet 2. desember og varer til 4. januar 2027. Spesifikasjoner for EEHRxF (artikkel 15) og krav til sikre behandlingsmiljøer (artikkel 73) er også på høring til 21. desember, men forslagene er ikke endelige krav. Konsekvens for Helse 4.0: følg utviklingen i datakvalitetsmetadata, utvekslingsformat og analysevern som en versjonert standardiseringsrisiko; hold profil- og kontrollvalg konfigurerbare til rettsaktene er avklart.",
+        "en": "Helsedirektoratet's EHDS overview says the European Commission's consultation on the Data Quality and Utility Label (Article 78) opened on 2 December and runs until 4 January 2027. Specifications for EEHRxF (Article 15) and requirements for secure processing environments (Article 73) are also open for consultation until 21 December, but these proposals are not final requirements. Health 4.0 consequence: track data-quality metadata, exchange formats and analytics safeguards as a versioned standards risk, and keep profile and control choices configurable until the implementing acts are settled."
+      },
+      "source": "Helsedirektoratet — høringer om EHDS",
+      "url": "https://www.helsedirektoratet.no/digitalisering-og-e-helse/det-europeiske-helsedataomradet-ehds/horinger-ehds",
+      "date": "2026-12-02",
       "impact": "medium"
     }
   ]
